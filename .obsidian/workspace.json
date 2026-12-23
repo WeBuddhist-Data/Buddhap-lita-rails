@@ -198,21 +198,25 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "d066ca5c15f520a5",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.paragraphs.md",
+    "0-INBOX/temp/SEG-bp/out.md",
+    "0-INBOX/temp/SEG-bp/assemble.pl",
+    "0-INBOX/segmented",
+    "0-INBOX/temp/SEG-bp/out_2.tsv",
+    "0-INBOX/temp/SEG-bp/list.tmp.2",
+    "0-INBOX/temp/SEG-bp/mbhrU6f2",
+    "0-INBOX/temp/SEG-bp/mvv41jyv",
+    "0-INBOX/temp/SEG-bp/out_1.tsv",
+    "0-INBOX/temp/SEG-bp/out_5.tsv",
+    "0-INBOX/temp/SEG-bp/out_7.tsv",
+    "0-INBOX/temp/SEG-bp/out_6.tsv",
+    "0-INBOX/temp/SEG-bp/BRIEF.md",
+    "0-INBOX/temp/SEG-bp/source-snapshot.md",
     "README.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
-    "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Prompts/example-expert.md",
-    "gemini-scribe/Scheduled-Tasks",
-    "gemini-scribe/Prompts",
-    "gemini-scribe",
     "CLAUDE.md",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__/tipitaka_org_atthakatha.cpython-310.pyc",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/tipitaka_org_atthakatha.py",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
@@ -231,10 +235,6 @@
     "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
     "4-SYSTEM/Skills/glossary-combine/SKILL.md",
     "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
-    "4-SYSTEM/Skills/format-commentary/SKILL.md",
-    "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md",
-    "4-SYSTEM/Skills/commentary-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/format-commentary/SKILL.md"
   ]
 }
