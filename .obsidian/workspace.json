@@ -15,10 +15,7 @@
               "state": {
                 "file": "README.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "icon": "lucide-file",
               "title": "README"
@@ -196,9 +193,7 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "gemini-scribe:Gemini Scribe: Agent Mode": false,
-      "footnote-list:Open footnote list": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "d066ca5c15f520a5",
