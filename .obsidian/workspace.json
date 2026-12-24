@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
+                "file": "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Segmented.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ"
+              "title": "དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Segmented"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 331.0996742248535
+    "width": 331.0996742248535,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -182,7 +183,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,9 +202,10 @@
   },
   "active": "d0a02384ecde844b",
   "lastOpenFiles": [
+    "0-INBOX/raw-data/དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ།.pdf",
+    "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
     "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ།.md",
     "0-INBOX/temp/SEG-bp/transclusion-align.tsv",
-    "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
     "0-INBOX/temp/SEG-bp/Segmented.before-transclusion.md.bak",
     "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Segmented.md",
     "conflict-files-obsidian-git.md",
@@ -215,7 +218,6 @@
     "0-INBOX/rSnTd2oT",
     "0-INBOX/temp/SEG-bp/tree.md",
     "0-INBOX/temp/SEG-bp/tree.pl",
-    "0-INBOX/raw-data/དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ།.pdf",
     "1-SOURCES/Commentaries/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
     "0-INBOX/raw-data/བསྟན་འགྱུར D3842 དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ.docx",
     "0-INBOX/temp/SEG-bp/out.md",
