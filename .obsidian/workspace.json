@@ -200,6 +200,9 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/SEG-bp/transclusion-align.tsv",
+    "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
+    "0-INBOX/temp/SEG-bp/Segmented.before-transclusion.md.bak",
     "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Segmented.md",
     "conflict-files-obsidian-git.md",
     "0-INBOX/toc-tree-དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
@@ -216,7 +219,6 @@
     "1-SOURCES/Commentaries/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
     "0-INBOX/raw-data/བསྟན་འགྱུར D3842 དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ.docx",
     "0-INBOX/raw-data/common_spell.docx",
-    "0-INBOX/raw-data/RD14DB033 དབུ་མ་རྩ་ཤེས་ཀྱི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ། segmentation.docx",
     "0-INBOX/temp/SEG-bp/out.md",
     "0-INBOX/temp/SEG-bp/BRIEF.md",
     "0-INBOX/temp/SEG-bp/source-snapshot.md",
@@ -233,7 +235,6 @@
     "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
     "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md"
+    "4-SYSTEM/Skills/property-creator/SKILL.md"
   ]
 }
