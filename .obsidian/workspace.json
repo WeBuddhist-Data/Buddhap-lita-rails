@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Segmented.md",
+                "file": "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Segmented"
+              "title": "དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion"
             }
           }
         ]
@@ -80,8 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 331.0996742248535,
-    "collapsed": true
+    "width": 331.0996742248535
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -200,14 +199,14 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "d0a02384ecde844b",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "0-INBOX/raw-data/དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ།.pdf",
     "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
+    "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion.md",
+    "0-INBOX/raw-data/དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ།.pdf",
     "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ།.md",
     "0-INBOX/temp/SEG-bp/transclusion-align.tsv",
     "0-INBOX/temp/SEG-bp/Segmented.before-transclusion.md.bak",
-    "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Segmented.md",
     "conflict-files-obsidian-git.md",
     "0-INBOX/toc-tree-དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
     "1-SOURCES/Text/jzapdVQd",
