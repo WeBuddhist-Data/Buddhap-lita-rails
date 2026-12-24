@@ -182,8 +182,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,7 +198,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "15014ceefa497d3c",
   "lastOpenFiles": [
     "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
     "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion.md",
