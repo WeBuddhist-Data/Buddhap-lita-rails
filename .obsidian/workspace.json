@@ -15,7 +15,10 @@
               "state": {
                 "file": "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion"
