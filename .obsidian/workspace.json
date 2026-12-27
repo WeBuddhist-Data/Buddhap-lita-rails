@@ -161,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,9 +179,19 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "005ca9b953d560dd",
+            "type": "leaf",
+            "state": {
+              "type": "footnote-list",
+              "state": {},
+              "icon": "list-ordered",
+              "title": "Footnote list"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -201,16 +211,18 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "15014ceefa497d3c",
+  "active": "d0a02384ecde844b",
   "lastOpenFiles": [
-    "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
-    "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion.md",
-    "0-INBOX/raw-data/དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ།.pdf",
+    "0-INBOX/toc-tree-དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
     "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ།.md",
+    "1-SOURCES/Text/CKSRudBA",
+    "0-INBOX/segmented/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_Transclusion.md",
+    "0-INBOX/segmented/དབུ་མ་རྩ་བ་ཚིགས་བཅད་ཕྱེད་པ།_བུདྡྷ་པཱ་ལི་ཏ.md",
+    "0-INBOX/raw-data/དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ།.pdf",
     "0-INBOX/temp/SEG-bp/transclusion-align.tsv",
     "0-INBOX/temp/SEG-bp/Segmented.before-transclusion.md.bak",
     "conflict-files-obsidian-git.md",
-    "0-INBOX/toc-tree-དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
     "1-SOURCES/Text/jzapdVQd",
     "0-INBOX/raw-data/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ།.docx",
     "0-INBOX/cxn9jHNL",
@@ -219,8 +231,6 @@
     "0-INBOX/rSnTd2oT",
     "0-INBOX/temp/SEG-bp/tree.md",
     "0-INBOX/temp/SEG-bp/tree.pl",
-    "1-SOURCES/Commentaries/དབུ་མ་རྩ་ཤེ_བུདྡྷ་པཱ་ལི་ཏ_བོད_02.md",
-    "0-INBOX/raw-data/བསྟན་འགྱུར D3842 དབུ་མ་རྩ་བའི་འགྲེལ་པ་བུདྡྷ་པཱ་ལི་ཏ.docx",
     "0-INBOX/temp/SEG-bp/out.md",
     "0-INBOX/temp/SEG-bp/BRIEF.md",
     "0-INBOX/temp/SEG-bp/source-snapshot.md",
